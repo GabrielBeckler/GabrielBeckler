@@ -2,7 +2,7 @@
 
 ### Desenvolvedor Full Stack | Estudante de Técnico em Informática 
 
-Sou estudante apaixonado por desenvolvimento de software, com experiência em desenvolvimento web adquirida durante meu estágio na **Manateus Soluções Tecnológicas**.
+Sou estudante apaixonado por desenvolvimento de software, com experiência em desenvolvimento web adquirida durante meu estágio na **Manatus Soluções Tecnológicas**.
 
 Atualmente estou aprofundando meus conhecimentos em **Java**, **C#**, desenvolvimento web e arquitetura de software, construindo projetos para evoluir minhas habilidades.
 
